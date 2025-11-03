@@ -53,7 +53,9 @@
 mod action;
 
 pub use action::*;
+pub use rewrite_files::RewriteFilesAction;
 mod append;
+mod rewrite_files;
 mod snapshot;
 mod sort_order;
 mod update_location;
